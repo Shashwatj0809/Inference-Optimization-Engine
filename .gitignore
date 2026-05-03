@@ -1,0 +1,33 @@
+# Test environment — not part of core system
+tests_env/
+
+# Results
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Temp files
+*.tmp
+*.log
+.DS_Store
+
+# Quantized model temp files
+autoinfer_quant_*/
+autoinfer_search_*/
